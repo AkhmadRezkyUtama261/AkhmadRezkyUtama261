@@ -8,11 +8,11 @@
 
 ## 🧑‍💻 About Me
 
-- 🔭 I'm currently working on: [Project kamu]
-- 🌱 I'm currently learning: React & Backend Development
+- 🔭 I'm currently working on: -
+- 🌱 I'm currently learning: UI/UX & Frontend Development
 - 👯 I'm looking to collaborate on: [Open source / project]
-- 💬 Ask me about: HTML and UI/UX
-- ⚡️ Fun fact: [Hal unik tentang kamu]
+- 💬 Ask me about: HTML, IT Governance and UI/UX
+- ⚡️ Fun fact: Saya orang yang adaftip dan komunikatif!
 
 ---
 
@@ -71,22 +71,23 @@
 
 ## 🚀 My Projects
 
-- 📌 [Project 1](link) — deskripsi singkat
+- 📌 [Project 1](link)
 
 ---
 
 ## 🧠 Currently Learning
 
 - ⚛️ React Advanced Concepts
-- 🌐 Front end developer
+- 🌐 Frontend developer
 - 🗄 Database Design with Postgres
 - 🤖 Artificial Intelligence
+- 
 
 ---
 
 ## ✨ Quote
 
-> "Yang belum imo gapapa, ga semua orang harus imo, tapi saya sudah imo"
+> "Jadilah yang terbaik dan bermanfaat bagi sekitar"
 
 ---
 
